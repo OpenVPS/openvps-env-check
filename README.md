@@ -73,3 +73,5 @@ Works with any dotenv-style file: `KEY=value`, `export KEY=value`, quoted values
 ## الترخيص / License
 
 MIT
+
+<!-- push-webhook test 2026-12-15 19:15 EET: trivial commit, no script change -->
